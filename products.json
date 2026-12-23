@@ -1,10 +1,32 @@
 {
  "meta": {
   "channel": "kwert_wear",
-  "updated": "2026-12-23T06:01:09Z",
-  "count": 371
+  "updated": "2026-12-23T13:49:39Z",
+  "count": 372
  },
  "products": [
+  {
+   "post": 1159,
+   "name": "Premium Kachestva",
+   "cat": "drop",
+   "prices": [
+    {
+     "emoji": "",
+     "price": 320000
+    }
+   ],
+   "price": 320000,
+   "photos": [
+    "images/1159.jpg",
+    "images/1160.jpg",
+    "images/1161.jpg",
+    "images/1162.jpg"
+   ],
+   "video": false,
+   "text": "Premium Kachestva🤩\nMexli\n⭐️Narx: 320.000 uzs+cargo\n🌟 Oldindan tolov 50%\n🌟Cargo: 13.000 100gr\n🚐5-10 kun✈️\n• Kwert🇺🇿•otziv\nRAZMER: M-3XL\n\nBuyurtma uchun - @kwert_admin ❤",
+   "date": "2026-12-23T11:47:16+00:00",
+   "url": "https://t.me/kwert_wear/1159"
+  },
   {
    "post": 1154,
    "name": "",
