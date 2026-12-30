@@ -1,10 +1,56 @@
 {
  "meta": {
   "channel": "kwert_wear",
-  "updated": "2026-12-30T06:25:28Z",
-  "count": 375
+  "updated": "2026-12-30T23:30:03Z",
+  "count": 377
  },
  "products": [
+  {
+   "post": 1173,
+   "name": "PREMIUM KACHESTVA",
+   "cat": "drop",
+   "prices": [
+    {
+     "emoji": "👖",
+     "price": 180000
+    },
+    {
+     "emoji": "👟",
+     "price": 290000
+    }
+   ],
+   "price": 180000,
+   "photos": [
+    "images/1173.jpg"
+   ],
+   "video": false,
+   "text": "PREMIUM KACHESTVA✅️😍\n⭐️Narx: 650.000 uzs+cargo💥\nAlohida:\n👔 270.000+ kargo\n👖 180.000+ kargo\n👟 290.000+ kargo\n🧣 89.000+ kargo\n🌟 Oldindan tolov 50%\n🌟Cargo: 13.000 100gr\n🚐5-11 kun✈️\n• Kwert🇺🇿•otziv\nBuyurtma uchun - @kwert_admin ❤",
+   "date": "2026-12-30T08:39:26+00:00",
+   "url": "https://t.me/kwert_wear/1173"
+  },
+  {
+   "post": 1172,
+   "name": "PREMIUM KACHESTVA",
+   "cat": "drop",
+   "prices": [
+    {
+     "emoji": "👖",
+     "price": 170000
+    },
+    {
+     "emoji": "👟",
+     "price": 220000
+    }
+   ],
+   "price": 170000,
+   "photos": [
+    "images/1172.jpg"
+   ],
+   "video": false,
+   "text": "PREMIUM KACHESTVA✅️😍\n⭐️Narx: 790.000 uzs+cargo💥\nAlohida:\n👔 290.000+ kargo\n👖 170.000+ kargo\n👟 220.000+ kargo\n🎩 200.000+ kargo\n🌟 Oldindan tolov 50%\n🌟Cargo: 13.000 100gr\n🚐5-11 kun✈️\n• Kwert🇺🇿•otziv\nBuyurtma uchun - @kwert_admin ❤",
+   "date": "2026-12-30T08:30:07+00:00",
+   "url": "https://t.me/kwert_wear/1172"
+  },
   {
    "post": 1170,
    "name": "",
